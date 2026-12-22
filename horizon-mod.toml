@@ -1,9 +1,9 @@
 id = "sound_physics"
 name = "Sound Physics"
-version = "0.1.0"
+version = "0.1.1"
 description = "Walls muffle sounds and caves echo. Rays from each sound find what stands in between, how the place rings and from which opening the sound reaches you. A Horizon port of Sound Physics Remastered by henkelmax."
 authors = ["OrangeRosee"]
-credits = "Sound Physics Remastered by henkelmax, from Sound Physics by Sonic Ether and Sound Physics Fabric by vlad2305m: the acoustics, the block values and the settings (GPL-3.0)"
+credits = "Sound Physics Remastered by henkelmax, from Sound Physics by Sonic Ether and Sound Physics Fabric by vlad2305m: the acoustics, the block values, the settings and the icon (GPL-3.0)"
 license = "GPL-3.0-only"
 api = "0.2"
 # Everything happens where the sound is heard; a server needs nothing.

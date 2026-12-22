@@ -52,5 +52,5 @@ the original's format. Each explains its lines; join a world again to apply a ch
 
 ## License
 
-GPL-3.0-only, as the original. See LICENSE. The changes from the original: rewritten in Rust for
-Horizon in December 2026, with the differences above.
+GPL-3.0-only, as the original. See LICENSE. The icon is the original's, resized. The changes from
+the original: rewritten in Rust for Horizon in December 2026, with the differences above.
